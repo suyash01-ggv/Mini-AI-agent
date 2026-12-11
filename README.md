@@ -1,4 +1,4 @@
-# Gemini AI Agent – Tool Calling System
+# AI Agent – Tool Calling System
 
 An intelligent AI agent powered by Google's Gemini LLM that understands user requests, determines whether a task can be performed using available tools, extracts parameters, and executes the appropriate API.
 
